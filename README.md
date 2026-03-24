@@ -1,2 +1,14 @@
 # tuesdayclass
 tuesdays class
+
+
+
+
+
+
+
+
+
+
+okay 
+
